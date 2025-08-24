@@ -1,0 +1,6 @@
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1_3_calculator\calculatorAdvanced\bin\Debug\calculatorAdvanced.dll
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1_3_calculator\calculatorAdvanced\bin\Debug\calculatorAdvanced.pdb
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1_3_calculator\calculatorAdvanced\obj\Debug\calculatorAdvanced.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1_3_calculator\calculatorAdvanced\obj\Debug\calculatorAdvanced.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1_3_calculator\calculatorAdvanced\obj\Debug\calculatorAdvanced.dll
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1_3_calculator\calculatorAdvanced\obj\Debug\calculatorAdvanced.pdb

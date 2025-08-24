@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\SWE40006\\assignment1\\Task1_3_calculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{03BCA6CB-2E28-4FD2-B345-50B18E4C9B7E}|calculatorApp\\calculatorApp.csproj|C:\\Users\\USER\\source\\repos\\SWE40006\\assignment1\\Task1_3_calculator\\calculatorapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03BCA6CB-2E28-4FD2-B345-50B18E4C9B7E}|calculatorApp\\calculatorApp.csproj|solutionrelative:calculatorapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2985836-EE9D-4AB0-9B2A-A6DD1D4A7302}|calculatorAdvanced\\calculatorAdvanced.csproj|c:\\users\\user\\source\\repos\\swe40006\\assignment1\\task1_3_calculator\\calculatoradvanced\\advancedmath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2985836-EE9D-4AB0-9B2A-A6DD1D4A7302}|calculatorAdvanced\\calculatorAdvanced.csproj|solutionrelative:calculatoradvanced\\advancedmath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4206DCC4-1655-4F2F-AD26-6DA468D05EC1}|calculatorPackage\\calculatorPackage.wixproj|c:\\users\\user\\source\\repos\\swe40006\\assignment1\\task1_3_calculator\\calculatorpackage\\calculatorcomponents.wxs||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4206DCC4-1655-4F2F-AD26-6DA468D05EC1}|calculatorPackage\\calculatorPackage.wixproj|solutionrelative:calculatorpackage\\calculatorcomponents.wxs||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4206DCC4-1655-4F2F-AD26-6DA468D05EC1}|calculatorPackage\\calculatorPackage.wixproj|c:\\users\\user\\source\\repos\\swe40006\\assignment1\\task1_3_calculator\\calculatorpackage\\package.wxs||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4206DCC4-1655-4F2F-AD26-6DA468D05EC1}|calculatorPackage\\calculatorPackage.wixproj|solutionrelative:calculatorpackage\\package.wxs||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03BCA6CB-2E28-4FD2-B345-50B18E4C9B7E}|calculatorApp\\calculatorApp.csproj|C:\\Users\\USER\\source\\repos\\SWE40006\\assignment1\\Task1_3_calculator\\calculatorapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{03BCA6CB-2E28-4FD2-B345-50B18E4C9B7E}|calculatorApp\\calculatorApp.csproj|solutionrelative:calculatorapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDC894C6-1A38-4552-95B7-4A4770918750}|calculatorCore\\calculatorCore.csproj|c:\\users\\user\\source\\repos\\swe40006\\assignment1\\task1_3_calculator\\calculatorcore\\coremath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDC894C6-1A38-4552-95B7-4A4770918750}|calculatorCore\\calculatorCore.csproj|solutionrelative:calculatorcore\\coremath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\SWE40006\\assignment1\\Task1_3_calculator\\calculatorApp\\Form1.cs",
+              "RelativeDocumentMoniker": "calculatorApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\SWE40006\\assignment1\\Task1_3_calculator\\calculatorApp\\Form1.cs",
+              "RelativeToolTip": "calculatorApp\\Form1.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAcwDQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T12:24:01.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Package.wxs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\SWE40006\\assignment1\\Task1_3_calculator\\calculatorPackage\\Package.wxs",
+              "RelativeDocumentMoniker": "calculatorPackage\\Package.wxs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\SWE40006\\assignment1\\Task1_3_calculator\\calculatorPackage\\Package.wxs",
+              "RelativeToolTip": "calculatorPackage\\Package.wxs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "71fa8cad-8471-402b-834a-c68922df4385.000080|",
+              "WhenOpened": "2025-08-22T07:08:12.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CalculatorComponents.wxs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\SWE40006\\assignment1\\Task1_3_calculator\\calculatorPackage\\CalculatorComponents.wxs",
+              "RelativeDocumentMoniker": "calculatorPackage\\CalculatorComponents.wxs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\SWE40006\\assignment1\\Task1_3_calculator\\calculatorPackage\\CalculatorComponents.wxs",
+              "RelativeToolTip": "calculatorPackage\\CalculatorComponents.wxs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "71fa8cad-8471-402b-834a-c68922df4385.000080|",
+              "WhenOpened": "2025-08-22T07:09:36.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "coreMath.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\SWE40006\\assignment1\\Task1_3_calculator\\calculatorCore\\coreMath.cs",
+              "RelativeDocumentMoniker": "calculatorCore\\coreMath.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\SWE40006\\assignment1\\Task1_3_calculator\\calculatorCore\\coreMath.cs",
+              "RelativeToolTip": "calculatorCore\\coreMath.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T11:47:47.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\SWE40006\\assignment1\\Task1_3_calculator\\calculatorApp\\Form1.cs",
+              "RelativeDocumentMoniker": "calculatorApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\SWE40006\\assignment1\\Task1_3_calculator\\calculatorApp\\Form1.cs [Design]",
+              "RelativeToolTip": "calculatorApp\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T12:20:59.563Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "advancedMath.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\SWE40006\\assignment1\\Task1_3_calculator\\calculatorAdvanced\\advancedMath.cs",
+              "RelativeDocumentMoniker": "calculatorAdvanced\\advancedMath.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\SWE40006\\assignment1\\Task1_3_calculator\\calculatorAdvanced\\advancedMath.cs",
+              "RelativeToolTip": "calculatorAdvanced\\advancedMath.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwBcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T11:54:21.005Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

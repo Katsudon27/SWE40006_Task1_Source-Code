@@ -1,0 +1,6 @@
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1_3_calculator\calculatorCore\bin\Debug\calculatorCore.dll
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1_3_calculator\calculatorCore\bin\Debug\calculatorCore.pdb
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1_3_calculator\calculatorCore\obj\Debug\calculatorCore.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1_3_calculator\calculatorCore\obj\Debug\calculatorCore.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1_3_calculator\calculatorCore\obj\Debug\calculatorCore.dll
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1_3_calculator\calculatorCore\obj\Debug\calculatorCore.pdb

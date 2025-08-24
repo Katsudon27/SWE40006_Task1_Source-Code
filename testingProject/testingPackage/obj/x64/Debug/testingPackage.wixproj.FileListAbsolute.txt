@@ -1,0 +1,6 @@
+C:\Users\USER\source\repos\SWE40006\assignment1\testingProject\testingPackage\bin\x64\Debug\en-US\testingPackage.msi
+C:\Users\USER\source\repos\SWE40006\assignment1\testingProject\testingPackage\bin\x64\Debug\en-US\testingPackage.wixpdb
+C:\Users\USER\source\repos\SWE40006\assignment1\testingProject\testingPackage\obj\x64\Debug\testingPackage.wixproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\SWE40006\assignment1\testingProject\testingPackage\obj\x64\Debug\en-US\testingPackage.msi
+C:\Users\USER\source\repos\SWE40006\assignment1\testingProject\testingPackage\obj\x64\Debug\en-US\testingPackage.wixpdb
+C:\Users\USER\source\repos\SWE40006\assignment1\testingProject\testingPackage\obj\x64\Debug\testingPackage.wixproj.BindTracking-en-US.txt

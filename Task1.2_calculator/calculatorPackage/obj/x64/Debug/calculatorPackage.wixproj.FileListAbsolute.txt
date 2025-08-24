@@ -1,0 +1,6 @@
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1.2_calculator\calculatorPackage\bin\x64\Debug\en-US\calculatorPackage.msi
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1.2_calculator\calculatorPackage\bin\x64\Debug\en-US\calculatorPackage.wixpdb
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1.2_calculator\calculatorPackage\obj\x64\Debug\calculatorPackage.wixproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1.2_calculator\calculatorPackage\obj\x64\Debug\en-US\calculatorPackage.msi
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1.2_calculator\calculatorPackage\obj\x64\Debug\en-US\calculatorPackage.wixpdb
+C:\Users\USER\source\repos\SWE40006\assignment1\Task1.2_calculator\calculatorPackage\obj\x64\Debug\calculatorPackage.wixproj.BindTracking-en-US.txt

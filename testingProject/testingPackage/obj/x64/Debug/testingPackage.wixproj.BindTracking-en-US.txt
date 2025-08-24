@@ -1,0 +1,4 @@
+BuiltPdbOutput	C:\Users\USER\source\repos\SWE40006\assignment1\testingProject\testingPackage\obj\x64\Debug\en-US\testingPackage.wixpdb
+BuiltTargetOutput	C:\Users\USER\source\repos\SWE40006\assignment1\testingProject\testingPackage\obj\x64\Debug\en-US\testingPackage.msi
+Input	C:\Users\USER\source\repos\SWE40006\assignment1\testingProject\testFormApp\bin\Debug\testFormApp.exe
+Intermediate	C:\Users\USER\source\repos\SWE40006\assignment1\testingProject\testingPackage\obj\x64\Debug\en-US\#cab1.cab

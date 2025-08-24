@@ -1,0 +1,17 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Fragment>
+    <ComponentGroup Id="CalculatorComponents" Directory="INSTALLFOLDER">
+      <Component>
+        <File Source="calculatorApp.exe" />
+      </Component>
+
+      <Component>
+        <File Source="calculatorCore.dll" />
+      </Component>
+
+      <Component>
+        <File Source="calculatorAdvanced.dll" />
+      </Component>
+    </ComponentGroup>
+  </Fragment>
+</Wix>

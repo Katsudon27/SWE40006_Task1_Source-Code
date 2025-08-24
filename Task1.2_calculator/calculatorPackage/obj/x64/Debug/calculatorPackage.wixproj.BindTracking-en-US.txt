@@ -1,0 +1,4 @@
+BuiltPdbOutput	C:\Users\USER\source\repos\SWE40006\assignment1\Task1.2_calculator\calculatorPackage\obj\x64\Debug\en-US\calculatorPackage.wixpdb
+BuiltTargetOutput	C:\Users\USER\source\repos\SWE40006\assignment1\Task1.2_calculator\calculatorPackage\obj\x64\Debug\en-US\calculatorPackage.msi
+Input	C:\Users\USER\source\repos\SWE40006\assignment1\Task1.2_calculator\calculatorApp\bin\Debug\calculatorApp.exe
+Intermediate	C:\Users\USER\source\repos\SWE40006\assignment1\Task1.2_calculator\calculatorPackage\obj\x64\Debug\en-US\#cab1.cab
